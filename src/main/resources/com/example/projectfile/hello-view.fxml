@@ -5,13 +5,13 @@
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.layout.VBox?>
 
-<VBox fx:id="homeScreenDashboard" alignment="CENTER" prefHeight="400.0" prefWidth="600.0" spacing="20.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/25" fx:controller="com.example.projectfile.HelloController">
+<VBox fx:id="homeScreenDashboard" alignment="CENTER" prefHeight="400.0" prefWidth="600.0" spacing="20.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectfile.HelloController">
     <padding>
         <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
     </padding>
 
     <Label fx:id="welcomeText" />
-    <Button alignment="CENTER" onAction="#homeButtonClickOnAction" text="Home" />
+   <Label alignment="CENTER" prefHeight="52.0" prefWidth="131.0" style="-fx-background-color: yellow;" text="Fantasy Kingdom" />
    <Button mnemonicParsing="false" onAction="#visitorButtonClickOnAction" text="User1: Visitor" />
    <Button layoutX="277.0" layoutY="241.0" mnemonicParsing="false" onAction="#ticketCounterStaffButtonClickOnAction" text="User2: Ticket Counter Staff" />
    <Button layoutX="277.0" layoutY="266.0" mnemonicParsing="false" onAction="#securityManagerButtonClickOnAction" text="User3: Security Manager" />

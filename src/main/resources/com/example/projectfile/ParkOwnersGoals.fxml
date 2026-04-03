@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane fx:id="parkOwnerDashboard" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectfile.parkOwnersController">
+   <children>
+      <Label layoutX="231.0" layoutY="32.0" style="-fx-background-color: Aqua;" text="Goals of Park Owner " />
+      <Button layoutX="63.0" layoutY="64.0" mnemonicParsing="false" onAction="#homeButtonClickOnAction" text="Home" />
+      <Button layoutX="180.0" layoutY="73.0" mnemonicParsing="false" onAction="#parkOwnerGoal1ButtonOnClick" text="Goal1: Approve business decisions" />
+      <Button layoutX="172.0" layoutY="116.0" mnemonicParsing="false" onAction="#parkOwnerGoal2ButtonOnClick" text="Goal2: Oversee Financial Performance" />
+      <Button layoutX="166.0" layoutY="158.0" mnemonicParsing="false" onAction="#parkOwnerGoal3ButtonOnClick" text="Goal3: Accept or Deny vendor proposal" />
+      <Button layoutX="192.0" layoutY="195.0" mnemonicParsing="false" onAction="#parkOwnerGoal4ButtonOnClick" text="Goal4: Approve New Ride List" />
+      <Button layoutX="179.0" layoutY="233.0" mnemonicParsing="false" onAction="#parkOwnerGoal5ButtonOnClick" text="Goal5:  Overseeing Ride Launches" />
+      <Button layoutX="160.0" layoutY="272.0" mnemonicParsing="false" onAction="#parkOwnerGoal6ButtonOnClick" text="Goal6: Approve Large-Scale Investment" />
+      <Button layoutX="164.0" layoutY="312.0" mnemonicParsing="false" onAction="#parkOwnerGoal7ButtonOnClick" text="Goal7:  Review Employee Performance" />
+      <Button layoutX="163.0" layoutY="355.0" mnemonicParsing="false" onAction="#parkOwnerGoal8ButtonOnClick" text="Goal8:  Monitor  Business Performance" />
+   </children>
+</AnchorPane>

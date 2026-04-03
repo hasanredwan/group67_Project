@@ -2,10 +2,13 @@ package com.example.projectfile;
 
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
 import javafx.scene.control.Label;
 import javafx.scene.layout.VBox;
 
 public class HelloController {
+
     @FXML
     private Label welcomeText;
     @FXML
@@ -16,7 +19,7 @@ public class HelloController {
         welcomeText.setText("Welcome to OOP Project!");
     }
 
-    @FXML
+    @Deprecated
     public void homeButtonClickOnAction(ActionEvent actionEvent) {
     }
 
@@ -42,5 +45,14 @@ public class HelloController {
 
     @FXML
     public void parkManagerButtonClickOnAction(ActionEvent actionEvent) {
+        try{
+            FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("ParkManagerGoals.fxml"));
+            Node node = fxmlLoader.load();
+            homeScreenDashboard.getChildren().setAll(node);
+
+        }
+        catch (Exception e){
+            e.printStackTrace();
+        }
     }
 }

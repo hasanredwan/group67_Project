@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane fx:id="homeScreenDashboard" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectfile.parkManagerController">
+   <children>
+      <Label layoutX="240.0" layoutY="33.0" style="-fx-background-color: Aqua;" text="Goals of Park Manager " />
+      <Button layoutX="197.0" layoutY="79.0" mnemonicParsing="false" onAction="#parkManagerGoal1ButtonOnClick" text="Goal1:Monitor Sales Performance" />
+      <Button layoutX="180.0" layoutY="116.0" mnemonicParsing="false" onAction="#parkManagerGoal2ButtonOnClick" text="Goal2: Launch Promotional Campaigns" />
+      <Button layoutX="207.0" layoutY="161.0" mnemonicParsing="false" onAction="#parkManagerGoal3ButtonOnClick" text="Goal3: Overviewing New Rides" />
+      <Button layoutX="188.0" layoutY="200.0" mnemonicParsing="false" onAction="#parkManagerGoal4ButtonOnClick" text="Goal4: Overview Customer Feedback" />
+      <Button layoutX="226.0" layoutY="237.0" mnemonicParsing="false" onAction="#parkManagerGoal5ButtonOnClick" text="Goal5: Review Ride Staus" />
+      <Button layoutX="170.0" layoutY="276.0" mnemonicParsing="false" onAction="#parkManagerGoal6ButtonOnClick" text="Goal6: Handle Employee Role Assignment" />
+      <Button layoutX="170.0" layoutY="319.0" mnemonicParsing="false" onAction="#parkManagerGoal7ButtonOnClick" text="Goal7: Assign Tasks to Department Heads" />
+      <Button layoutX="202.0" layoutY="361.0" mnemonicParsing="false" onAction="#parkManagerGoal8ButtonOnClick" text="Goal8: Manage Employee Leave" />
+      <Button layoutX="65.0" layoutY="54.0" mnemonicParsing="false" onAction="#homeButtonClickOnAction" text="Home" />
+   </children>
+</AnchorPane>
