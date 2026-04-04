@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectfile.Akash.MonitorSecurityController">
+   <children>
+      <Label layoutX="249.0" layoutY="32.0" text="Securitys">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="39.0" layoutY="87.0" text="ID" />
+      <Label layoutX="39.0" layoutY="117.0" text="Name" />
+      <Label layoutX="293.0" layoutY="87.0" text="Phone No" />
+      <Label layoutX="293.0" layoutY="117.0" text="Assign Zone" />
+      <Label fx:id="nameL" layoutX="106.0" layoutY="117.0" text="Label" />
+      <Label fx:id="pNL" layoutX="391.0" layoutY="87.0" text="Label" />
+      <Label fx:id="assignZoneL" layoutX="391.0" layoutY="117.0" text="Label" />
+      <ComboBox fx:id="idCB" layoutX="106.0" layoutY="83.0" onAction="#idOA" prefWidth="150.0" />
+      <TableView fx:id="securityTV" layoutX="131.0" layoutY="160.0" prefHeight="200.0" prefWidth="339.0">
+        <columns>
+          <TableColumn fx:id="idTC" prefWidth="89.0" text="ID" />
+          <TableColumn fx:id="nameTC" prefWidth="109.0" text="Name" />
+            <TableColumn fx:id="pNTC" prefWidth="112.0" text="Phone No" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

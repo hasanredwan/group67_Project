@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectfile.Akash.SecurityZoneController">
+   <children>
+      <Label layoutX="223.0" layoutY="25.0" text="Security Zone">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="65.0" layoutY="106.0" text="Name" />
+      <Label layoutX="65.0" layoutY="133.0" text="Location" />
+      <TextField fx:id="nameTF" layoutX="149.0" layoutY="102.0" />
+      <TextArea fx:id="locationTA" layoutX="149.0" layoutY="133.0" prefHeight="94.0" prefWidth="149.0" />
+      <Button layoutX="391.0" layoutY="138.0" mnemonicParsing="false" onAction="#addZoneOA" text="Add New Security Zone" />
+      <TableView fx:id="zoneTV" layoutX="167.0" layoutY="239.0" prefHeight="156.0" prefWidth="267.0">
+        <columns>
+          <TableColumn fx:id="nameTC" prefWidth="85.0" text="Name" />
+          <TableColumn fx:id="locationTC" prefWidth="162.0" text="Location" />
+        </columns>
+      </TableView>
+      <Label layoutX="65.0" layoutY="74.0" text="ID" />
+      <TextField fx:id="idTF" layoutX="149.0" layoutY="70.0" />
+   </children>
+</AnchorPane>

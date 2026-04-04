@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectfile.Akash.SecurityZoneInfoController">
+   <children>
+      <Label layoutX="217.0" layoutY="14.0" text="Security Zones">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="29.0" layoutY="73.0" text="Zone ID" />
+      <Label layoutX="29.0" layoutY="107.0" text="Zone Name" />
+      <Label layoutX="307.0" layoutY="73.0" text="Zone Area" />
+      <Label layoutX="307.0" layoutY="107.0" text="Assigned" />
+      <Label fx:id="nameL" layoutX="113.0" layoutY="107.0" text="Label" />
+      <Label fx:id="assignedL" layoutX="383.0" layoutY="107.0" text="Label" />
+      <Label fx:id="areaL" layoutX="383.0" layoutY="73.0" text="Label" />
+      <ComboBox fx:id="idCB" layoutX="113.0" layoutY="69.0" onAction="#idOA" prefWidth="150.0" />
+      <TableView fx:id="zoneTV" layoutX="200.0" layoutY="186.0" prefHeight="200.0" prefWidth="200.0">
+        <columns>
+          <TableColumn fx:id="idTC" prefWidth="75.0" text="Zone ID" />
+          <TableColumn fx:id="nameTC" prefWidth="95.0" text="Zone Name" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

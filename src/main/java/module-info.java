@@ -5,5 +5,8 @@ module com.example.projectfile {
 
 
     opens com.example.projectfile to javafx.fxml;
+
+    opens com.example.projectfile.Akash to javafx.fxml, javafx.base;
+
     exports com.example.projectfile;
 }

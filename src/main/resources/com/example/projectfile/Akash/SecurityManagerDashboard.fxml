@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+
+<BorderPane fx:id="securityManagerBP" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectfile.Akash.SecurityManagerDashboardController">
+   <center>
+      <AnchorPane prefHeight="400.0" prefWidth="600.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label layoutX="201.0" layoutY="44.0" text="Security Manager">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+            <Label layoutX="46.0" layoutY="167.0" text="Name" />
+            <Label fx:id="nameL" layoutX="103.0" layoutY="167.0" text="Label" />
+            <Label layoutX="46.0" layoutY="132.0" text="ID" />
+            <Label fx:id="idL" layoutX="103.0" layoutY="132.0" text="Label" />
+            <Label layoutX="361.0" layoutY="132.0" text="DoB" />
+            <Label layoutX="361.0" layoutY="167.0" text="DoJ" />
+            <Label fx:id="dobL" layoutX="421.0" layoutY="132.0" text="Label" />
+            <Label fx:id="dojL" layoutX="421.0" layoutY="167.0" text="Label" />
+         </children>
+      </AnchorPane>
+   </center>
+   <left>
+      <VBox prefHeight="400.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <Button mnemonicParsing="false" onAction="#dashboardOA" prefHeight="35.0" prefWidth="200.0" text="Dashboard" />
+            <Button mnemonicParsing="false" onAction="#addEmployeeOA" prefHeight="35.0" prefWidth="200.0" text="Add Employee" />
+            <Button mnemonicParsing="false" onAction="#securityZonesOA" prefHeight="35.0" prefWidth="200.0" text="Security Zones" />
+            <Button mnemonicParsing="false" onAction="#assignSecurityOA" prefHeight="35.0" prefWidth="200.0" text="Assign Security" />
+            <Button mnemonicParsing="false" onAction="#monitorSecurityOA" prefHeight="35.0" prefWidth="200.0" text="Monitor Security" />
+            <Button mnemonicParsing="false" onAction="#monitorVisitorOA" prefHeight="35.0" prefWidth="200.0" text="Monitor Visitor" />
+            <Button mnemonicParsing="false" onAction="#reviewReportOA" prefHeight="35.0" prefWidth="200.0" text="Review Report" />
+            <Button mnemonicParsing="false" onAction="#generateReportOA" prefHeight="35.0" prefWidth="200.0" text="Generate Report" />
+            <Button mnemonicParsing="false" onAction="#rulesRegulationsOA" prefHeight="35.0" prefWidth="200.0" text="Rules &amp; Regulations" />
+            <Button mnemonicParsing="false" onAction="#signOutOA" prefHeight="35.0" prefWidth="200.0" text="Signout" />
+         </children>
+      </VBox>
+   </left>
+</BorderPane>

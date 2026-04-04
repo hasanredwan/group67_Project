@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectfile.Akash.SecurityGenerateReportController">
+   <children>
+      <Label layoutX="207.0" layoutY="14.0" text="Generate Report">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="37.0" layoutY="70.0" text="Subject ID" />
+      <Label layoutX="37.0" layoutY="111.0" text="Type" />
+      <Label fx:id="typeL" layoutX="114.0" layoutY="114.0" text="Label" />
+      <Label layoutX="36.0" layoutY="155.0" text="Description" />
+      <TextField fx:id="idTF" layoutX="113.0" layoutY="66.0" />
+      <TextArea fx:id="descriptionTA" layoutX="113.0" layoutY="155.0" prefHeight="186.0" prefWidth="459.0" />
+      <Button layoutX="494.0" layoutY="352.0" mnemonicParsing="false" onAction="#sendOA" prefHeight="25.0" prefWidth="78.0" text="Send" />
+      <Label fx:id="dateL" alignment="CENTER_RIGHT" layoutX="475.0" layoutY="70.0" prefHeight="17.0" prefWidth="97.0" text="Date" />
+   </children>
+</AnchorPane>
