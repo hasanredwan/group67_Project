@@ -19,10 +19,6 @@ public class HelloController {
         welcomeText.setText("Welcome to OOP Project!");
     }
 
-    @Deprecated
-    public void homeButtonClickOnAction(ActionEvent actionEvent) {
-    }
-
     @FXML
     public void securityStaffButtonClickOnAction(ActionEvent actionEvent) {
     }
@@ -41,6 +37,15 @@ public class HelloController {
 
     @FXML
     public void parkOwnerButtonClickOnAction(ActionEvent actionEvent) {
+        try{
+            FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("ParkOwnersGoals.fxml"));
+            Node node = fxmlLoader.load();
+            homeScreenDashboard.getChildren().setAll(node);
+
+        }
+        catch (Exception e){
+            e.printStackTrace();
+        }
     }
 
     @FXML

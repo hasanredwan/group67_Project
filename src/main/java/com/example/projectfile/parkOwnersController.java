@@ -1,6 +1,8 @@
 package com.example.projectfile;
 
 import javafx.event.ActionEvent;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
 import javafx.scene.layout.AnchorPane;
 
 public class parkOwnersController
@@ -8,6 +10,9 @@ public class parkOwnersController
 
     @javafx.fxml.FXML
     private AnchorPane parkOwnerDashboard;
+
+    @javafx.fxml.FXML
+    private AnchorPane homeScreenDashboard;
 
     @javafx.fxml.FXML
     public void initialize() {
@@ -35,7 +40,16 @@ public class parkOwnersController
 
     @javafx.fxml.FXML
     public void homeButtonClickOnAction(ActionEvent actionEvent) {
+        try{
+            FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("hello-view.fxml"));
+            Node node = fxmlLoader.load();
+            parkOwnerDashboard.getChildren().setAll(node);
 
+        }
+        catch(Exception e){
+            e.printStackTrace();
+
+        }
     }
 
     @javafx.fxml.FXML
