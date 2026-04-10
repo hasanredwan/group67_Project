@@ -1,6 +1,7 @@
 package com.example.projectfile;
 
-import com.example.projectfile.Akash.SecurityDashboardController;
+import com.example.projectfile.Akash.*;
+import com.example.projectfile.Akash.SecurityManager;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
@@ -11,10 +12,8 @@ import javafx.scene.control.ComboBox;
 import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
 import javafx.stage.Stage;
-import com.example.projectfile.Akash.Security;
-import com.example.projectfile.Akash.SecurityManager;
 import com.example.projectfile.Akash.SecurityDashboardController;
-import com.example.projectfile.Akash.SecurityManagerDashboardController;
+import jdk.jshell.execution.Util;
 
 import java.io.IOException;
 import java.time.LocalDate;
@@ -37,8 +36,8 @@ public class LoginController
     public void initialize() {
         typeCB.getItems().addAll("Security Manager", "Security");
 
-        securityManagerArrayList.add(new SecurityManager("1111", "Security Manager 1", "1234", "01234567890", LocalDate.of(2000, 4, 15)));
-        securityArrayList.add(new Security("2222", "Security 1", "1234", "01234567890", LocalDate.of(2000, 4, 15)));
+        securityManagerArrayList = Utils.readSecurityManager();
+        securityArrayList = Utils.readSecurity();
     }
 
     @javafx.fxml.FXML
@@ -101,4 +100,5 @@ public class LoginController
             alert.showAndWait();
         }
     }
+
 }

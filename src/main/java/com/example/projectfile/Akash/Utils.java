@@ -15,6 +15,70 @@ public class Utils {
         return String.valueOf(number);
     }
 
+    // security manager
+    public static ArrayList<SecurityManager> readSecurityManager() {
+        ArrayList<SecurityManager> securityManagerArrayList = new ArrayList<>() ;
+        File f = null;
+        FileInputStream fis = null;
+        ObjectInputStream ois = null;
+
+        try {
+            f = new File("SecurityManager.bin");
+            fis = new FileInputStream(f);
+            ois = new ObjectInputStream(fis);
+            SecurityManager securityManager;
+            try{
+                while(true){
+                    securityManager = (SecurityManager) ois.readObject();
+                    securityManagerArrayList.add(securityManager) ;
+                }
+            }
+            catch(Exception e){
+                System.out.println("Error: " + e.getMessage());
+            }
+        } catch (Exception ex) {
+            System.out.println("External Error: " + ex.getMessage());
+        }
+        finally {
+            try {
+
+                if(ois != null) ois.close();
+            } catch (IOException ex) { }
+        }
+        return securityManagerArrayList ;
+    }
+
+    public static void writeSecurityManager(SecurityManager securityManager) {
+        File f = null;
+        FileOutputStream fos = null;
+        ObjectOutputStream oos = null;
+
+        try {
+            f = new File("SecurityManager.bin");
+            if(f.exists()){
+                fos = new FileOutputStream(f,true);
+                oos = new AppendableObjectOutputStream(fos);
+//                oos = new ObjectOutputStream(fos) ;
+            }
+            else{
+                fos = new FileOutputStream(f);
+                oos = new ObjectOutputStream(fos);
+            }
+
+            oos.writeObject(securityManager);
+            System.out.println(securityManager);
+
+        } catch (Exception e) {
+            System.out.println("Error: " + e.getMessage());
+        } finally {
+            try {
+                if(oos != null) oos.close();
+            } catch (IOException ex) {
+                System.out.println("Error: " + ex.getMessage());
+            }
+        }
+    }
+
     // security
     public static ArrayList<String> readSecurityID() {
         ArrayList<String> securityArrayList = new ArrayList<>() ;
@@ -98,6 +162,7 @@ public class Utils {
             }
 
             oos.writeObject(security);
+            System.out.println(security);
 
         } catch (Exception e) {
             System.out.println("Error: " + e.getMessage());
