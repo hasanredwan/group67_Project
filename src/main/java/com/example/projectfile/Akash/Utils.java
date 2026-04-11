@@ -1,6 +1,6 @@
 package com.example.projectfile.Akash;
 
-import com.example.projectfile.AppendableObjectOutputStream;
+import com.example.projectfile.HelloController;
 
 import java.io.*;
 import java.util.ArrayList;
@@ -57,7 +57,7 @@ public class Utils {
             f = new File("SecurityManager.bin");
             if(f.exists()){
                 fos = new FileOutputStream(f,true);
-                oos = new AppendableObjectOutputStream(fos);
+                oos = new ObjectOutputStream(fos);
 //                oos = new ObjectOutputStream(fos) ;
             }
             else{
@@ -153,7 +153,7 @@ public class Utils {
             f = new File("Security.bin");
             if(f.exists()){
                 fos = new FileOutputStream(f,true);
-                oos = new AppendableObjectOutputStream(fos);
+                oos = new ObjectOutputStream(fos);
 //                oos = new ObjectOutputStream(fos) ;
             }
             else{
@@ -249,7 +249,7 @@ public class Utils {
             f = new File("SecurityZone.bin");
             if(f.exists()){
                 fos = new FileOutputStream(f,true);
-                oos = new AppendableObjectOutputStream(fos);
+                oos = new ObjectOutputStream(fos);
 //                oos = new ObjectOutputStream(fos) ;
             }
             else{
@@ -389,7 +389,7 @@ public class Utils {
             f = new File("RulesRegulations.bin");
             if(f.exists()){
                 fos = new FileOutputStream(f,true);
-                oos = new AppendableObjectOutputStream(fos);
+                oos = new ObjectOutputStream(fos);
 //                oos = new ObjectOutputStream(fos) ;
             }
             else{
@@ -452,7 +452,7 @@ public class Utils {
             f = new File("SecurityReport.bin");
             if(f.exists()){
                 fos = new FileOutputStream(f,true);
-                oos = new AppendableObjectOutputStream(fos);
+                oos = new ObjectOutputStream(fos);
 //                oos = new ObjectOutputStream(fos) ;
             }
             else{

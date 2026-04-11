@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oopfinal.fantasykingdom.SubmitInvestmentApprovalReportController">
+    <children>
+        <Label fx:id="investmentnametext" layoutX="34.0" layoutY="71.0" text="Investment name:" />
+        <TextField fx:id="investmentnametextfield" layoutX="165.0" layoutY="67.0" />
+        <Label fx:id="investmentdetailstext" layoutX="26.0" layoutY="113.0" text="Investment Details:" />
+        <TextField fx:id="detailstextfield" layoutX="165.0" layoutY="109.0" />
+        <Button layoutX="206.0" layoutY="188.0" mnemonicParsing="false" onAction="#submitonAction" text="submit" />
+    </children>
+</AnchorPane>
