@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.finalproject.HelprequestController">
+   <children>
+      <Label fx:id="helprequestfx" alignment="CENTER" layoutX="125.0" layoutY="29.0" prefHeight="46.0" prefWidth="319.0" text="HELP REQUEST" />
+      <TextField fx:id="enterissuewtitltletxfield" layoutX="30.0" layoutY="75.0" promptText="Enter issue title" />
+      <TextArea fx:id="textareafxid" layoutX="25.0" layoutY="109.0" prefHeight="76.0" prefWidth="278.0" promptText="Describe issue in Details" />
+      <ComboBox fx:id="selectissuetypeCB" layoutX="25.0" layoutY="200.0" prefHeight="32.0" prefWidth="236.0" promptText="Select issue Type" />
+      <Button layoutX="38.0" layoutY="258.0" mnemonicParsing="false" onAction="#Submitrequestonaction" prefHeight="25.0" prefWidth="109.0" text="Submit Request" />
+      <TableView fx:id="tableviewfxid" layoutX="26.0" layoutY="308.0" prefHeight="116.0" prefWidth="575.0">
+        <columns>
+          <TableColumn fx:id="nametablefx" prefWidth="177.33334350585938" text="Name" />
+          <TableColumn fx:id="nameidfx" minWidth="0.0" prefWidth="136.0" text="Name Id" />
+            <TableColumn fx:id="issuefx" minWidth="0.0" prefWidth="66.66668701171875" text="Issue" />
+            <TableColumn minWidth="0.0" prefWidth="205.33331298828125" text="Type" />
+        </columns>
+      </TableView>
+      <Label fx:id="statusfxid" layoutX="286.0" layoutY="192.0" prefHeight="107.0" prefWidth="278.0" text="status" />
+      <Button layoutX="25.0" layoutY="27.0" mnemonicParsing="false" onAction="#BackHomeOnaction" text="BackHome" />
+   </children>
+</AnchorPane>

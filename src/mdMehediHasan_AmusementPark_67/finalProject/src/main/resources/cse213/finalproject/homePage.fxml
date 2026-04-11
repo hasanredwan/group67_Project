@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.finalproject.HomePageController">
+   <children>
+      <Label fx:id="homepagefxid" layoutY="-2.0" prefHeight="96.0" prefWidth="602.0" text="                                                    Visitor Home">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button layoutX="14.0" layoutY="122.0" mnemonicParsing="false" onAction="#viewhomepageonaction" prefHeight="42.0" prefWidth="263.0" text="View Homepage of The Park">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="333.0" layoutY="122.0" mnemonicParsing="false" onAction="#enterparkonaction" prefHeight="42.0" prefWidth="263.0" text="Enter Park">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="14.0" layoutY="179.0" mnemonicParsing="false" onAction="#rideinfoonaction" prefHeight="42.0" prefWidth="263.0" text="Ride info">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="14.0" layoutY="236.0" mnemonicParsing="false" onAction="#enjoyrideonaaction" prefHeight="42.0" prefWidth="263.0" text="Enjoy Ride">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="328.0" layoutY="179.0" mnemonicParsing="false" onAction="#showsonaction" prefHeight="42.0" prefWidth="263.0" text="Shows">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="333.0" layoutY="236.0" mnemonicParsing="false" onAction="#helpdeskonaction" prefHeight="42.0" prefWidth="263.0" text="Help Desk">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="14.0" layoutY="299.0" mnemonicParsing="false" onAction="#purchasefoodonaction" prefHeight="42.0" prefWidth="263.0" text="Purchase Food">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="333.0" layoutY="299.0" mnemonicParsing="false" onAction="#exitonaction" prefHeight="42.0" prefWidth="263.0" text="Exit">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
